@@ -1,0 +1,149 @@
+[
+  {
+    "endpoint": "POST /api/auth/register",
+    "status_code": 400,
+    "response_time": "0.10s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:07.859414"
+  },
+  {
+    "endpoint": "POST /api/auth/login",
+    "status_code": 401,
+    "response_time": "0.05s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:07.918578"
+  },
+  {
+    "endpoint": "GET /api/appointments",
+    "status_code": 401,
+    "response_time": "0.06s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.020517"
+  },
+  {
+    "endpoint": "POST /api/appointments",
+    "status_code": 401,
+    "response_time": "0.03s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.089133"
+  },
+  {
+    "endpoint": "PUT /api/appointments/1",
+    "status_code": 401,
+    "response_time": "0.04s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.176896"
+  },
+  {
+    "endpoint": "DELETE /api/appointments/1",
+    "status_code": 401,
+    "response_time": "0.02s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.234596"
+  },
+  {
+    "endpoint": "GET /api/prescriptions",
+    "status_code": 401,
+    "response_time": "0.03s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.306770"
+  },
+  {
+    "endpoint": "POST /api/prescriptions",
+    "status_code": 401,
+    "response_time": "0.03s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.359580"
+  },
+  {
+    "endpoint": "PUT /api/prescriptions/1",
+    "status_code": 401,
+    "response_time": "0.04s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.445471"
+  },
+  {
+    "endpoint": "PUT /api/prescriptions/accept/1",
+    "status_code": 401,
+    "response_time": "0.03s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.504355"
+  },
+  {
+    "endpoint": "DELETE /api/prescriptions/1",
+    "status_code": 401,
+    "response_time": "0.04s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.605681"
+  },
+  {
+    "endpoint": "GET /api/medications",
+    "status_code": 401,
+    "response_time": "0.02s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.662227"
+  },
+  {
+    "endpoint": "POST /api/medications",
+    "status_code": 401,
+    "response_time": "0.02s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.714546"
+  },
+  {
+    "endpoint": "PUT /api/medications/1",
+    "status_code": 401,
+    "response_time": "0.03s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.766987"
+  },
+  {
+    "endpoint": "DELETE /api/medications/1",
+    "status_code": 401,
+    "response_time": "0.04s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.860856"
+  },
+  {
+    "endpoint": "GET /api/notifications",
+    "status_code": 401,
+    "response_time": "0.04s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:08.931482"
+  },
+  {
+    "endpoint": "PUT /api/notifications/1/read",
+    "status_code": 401,
+    "response_time": "0.02s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:09.000126"
+  },
+  {
+    "endpoint": "GET /api/admin/users",
+    "status_code": 401,
+    "response_time": "0.03s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:09.074813"
+  },
+  {
+    "endpoint": "POST /api/admin/users",
+    "status_code": 401,
+    "response_time": "0.04s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:09.142842"
+  },
+  {
+    "endpoint": "PUT /api/admin/users/1",
+    "status_code": 405,
+    "response_time": "0.05s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:09.215804"
+  },
+  {
+    "endpoint": "DELETE /api/admin/users/1",
+    "status_code": 401,
+    "response_time": "0.04s",
+    "success": false,
+    "timestamp": "2026-01-20T23:48:09.296235"
+  }
+]

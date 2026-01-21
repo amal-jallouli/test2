@@ -1,0 +1,450 @@
+2026-01-20 18:49:45 | INFO | Lancement validation 21 endpoints
+2026-01-20 18:49:45 | INFO | TEST: POST /api/auth/register
+2026-01-20 18:49:45 | INFO | POST /api/auth/register | Status: 400 | Time: 0.77s
+2026-01-20 18:49:45 | INFO | TEST: POST /api/auth/login
+2026-01-20 18:49:46 | INFO | POST /api/auth/login | Status: 401 | Time: 0.24s
+2026-01-20 18:49:46 | INFO | TEST: GET /api/appointments
+2026-01-20 18:49:46 | INFO | Auth token status: 401
+2026-01-20 18:49:46 | INFO | GET /api/appointments | Status: 401 | Time: 0.12s
+2026-01-20 18:49:46 | INFO | TEST: POST /api/appointments
+2026-01-20 18:49:46 | INFO | Auth token status: 401
+2026-01-20 18:49:46 | INFO | POST /api/appointments | Status: 401 | Time: 0.07s
+2026-01-20 18:49:46 | INFO | TEST: PUT /api/appointments/1
+2026-01-20 18:49:46 | INFO | Auth token status: 401
+2026-01-20 18:49:46 | INFO | PUT /api/appointments/1 | Status: 401 | Time: 0.05s
+2026-01-20 18:49:46 | INFO | TEST: DELETE /api/appointments/1
+2026-01-20 18:49:46 | INFO | Auth token status: 401
+2026-01-20 18:49:46 | INFO | DELETE /api/appointments/1 | Status: 401 | Time: 0.05s
+2026-01-20 18:49:46 | INFO | TEST: GET /api/prescriptions
+2026-01-20 18:49:46 | INFO | Auth token status: 401
+2026-01-20 18:49:46 | INFO | GET /api/prescriptions | Status: 401 | Time: 0.04s
+2026-01-20 18:49:46 | INFO | TEST: POST /api/prescriptions
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | POST /api/prescriptions | Status: 401 | Time: 0.05s
+2026-01-20 18:49:47 | INFO | TEST: PUT /api/prescriptions/1
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | PUT /api/prescriptions/1 | Status: 401 | Time: 0.04s
+2026-01-20 18:49:47 | INFO | TEST: PUT /api/prescriptions/accept/1
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | PUT /api/prescriptions/accept/1 | Status: 401 | Time: 0.04s
+2026-01-20 18:49:47 | INFO | TEST: DELETE /api/prescriptions/1
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | DELETE /api/prescriptions/1 | Status: 401 | Time: 0.03s
+2026-01-20 18:49:47 | INFO | TEST: GET /api/medications
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | GET /api/medications | Status: 401 | Time: 0.04s
+2026-01-20 18:49:47 | INFO | TEST: POST /api/medications
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | POST /api/medications | Status: 401 | Time: 0.04s
+2026-01-20 18:49:47 | INFO | TEST: PUT /api/medications/1
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | PUT /api/medications/1 | Status: 401 | Time: 0.03s
+2026-01-20 18:49:47 | INFO | TEST: DELETE /api/medications/1
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | DELETE /api/medications/1 | Status: 401 | Time: 0.05s
+2026-01-20 18:49:47 | INFO | TEST: GET /api/notifications
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | GET /api/notifications | Status: 401 | Time: 0.04s
+2026-01-20 18:49:47 | INFO | TEST: PUT /api/notifications/1/read
+2026-01-20 18:49:47 | INFO | Auth token status: 401
+2026-01-20 18:49:47 | INFO | PUT /api/notifications/1/read | Status: 401 | Time: 0.05s
+2026-01-20 18:49:47 | INFO | TEST: GET /api/admin/users
+2026-01-20 18:49:48 | INFO | Auth token status: 401
+2026-01-20 18:49:48 | INFO | GET /api/admin/users | Status: 401 | Time: 0.04s
+2026-01-20 18:49:48 | INFO | TEST: POST /api/admin/users
+2026-01-20 18:49:48 | INFO | Auth token status: 401
+2026-01-20 18:49:48 | INFO | POST /api/admin/users | Status: 401 | Time: 0.03s
+2026-01-20 18:49:48 | INFO | TEST: PUT /api/admin/users/1
+2026-01-20 18:49:48 | INFO | Auth token status: 401
+2026-01-20 18:49:48 | INFO | PUT /api/admin/users/1 | Status: 405 | Time: 0.05s
+2026-01-20 18:49:48 | INFO | TEST: DELETE /api/admin/users/1
+2026-01-20 18:49:48 | INFO | Auth token status: 401
+2026-01-20 18:49:48 | INFO | DELETE /api/admin/users/1 | Status: 401 | Time: 0.04s
+2026-01-20 18:49:48 | INFO | Résultats sauvegardés: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\reports\swagger_results.json
+2026-01-20 18:50:03 | INFO | === Test: Admin dashboard ===
+2026-01-20 18:50:04 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_dashboard_20260120_185003.png
+2026-01-20 18:50:04 | ERROR | \u274c Test admin_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 18:50:04 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_dashboard_20260120_185004.png
+2026-01-20 18:50:08 | INFO | === Test: Accès gestion utilisateurs ===
+2026-01-20 18:50:08 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_user_management_access_20260120_185008.png
+2026-01-20 18:50:08 | ERROR | \u274c Test user_management_access échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 18:50:08 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_user_management_access_20260120_185008.png
+2026-01-20 18:50:11 | INFO | === Test: Déconnexion admin ===
+2026-01-20 18:50:11 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_logout_20260120_185011.png
+2026-01-20 18:50:11 | ERROR | \u274c Test admin_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 18:50:12 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_logout_20260120_185011.png
+2026-01-20 18:50:15 | INFO | === Test: Dashboard docteur ===
+2026-01-20 18:50:15 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_dashboard_20260120_185015.png
+2026-01-20 18:50:15 | ERROR | \u274c Test doctor_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 18:50:15 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_dashboard_loaded_20260120_185015.png
+2026-01-20 18:50:18 | INFO | === Test: Voir rendez-vous en attente ===
+2026-01-20 18:50:18 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_view_appointments_20260120_185018.png
+2026-01-20 18:50:18 | ERROR | \u274c Test view_appointments échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 18:50:18 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_view_pending_appointments_20260120_185018.png
+2026-01-20 18:50:21 | INFO | === Test: Accepter rendez-vous ===
+2026-01-20 18:50:21 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_accept_appointment_20260120_185021.png
+2026-01-20 18:50:21 | ERROR | \u274c Test accept_appointment échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 18:50:21 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_accept_appointment_20260120_185021.png
+2026-01-20 18:50:24 | INFO | === Test: Flux création ordonnance ===
+2026-01-20 18:50:25 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_create_prescription_flow_20260120_185024.png
+2026-01-20 18:50:25 | ERROR | \u274c Test create_prescription_flow échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 18:50:25 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_create_prescription_flow_20260120_185025.png
+2026-01-20 18:50:28 | INFO | === Test: Déconnexion docteur ===
+2026-01-20 18:50:28 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_logout_20260120_185028.png
+2026-01-20 18:50:28 | ERROR | \u274c Test doctor_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 18:50:28 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_logout_20260120_185028.png
+2026-01-20 18:50:31 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:50:33 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[wrong@user.com-Patient123!-invalide]_20260120_185033.png
+2026-01-20 18:50:36 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:50:38 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com-badpass123-incorrect]_20260120_185037.png
+2026-01-20 18:50:41 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:50:45 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com--obligatoire]_20260120_185045.png
+2026-01-20 18:50:49 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:50:50 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[-Patient123!-obligatoire]_20260120_185050.png
+2026-01-20 18:50:53 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:50:55 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[invalid-email-format-Patient123!-valide]_20260120_185054.png
+2026-01-20 18:50:58 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:50:59 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_success_20260120_185059.png
+2026-01-20 18:51:02 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:51:03 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_missing_date_20260120_185103.png
+2026-01-20 18:52:41 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:52:45 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:52:49 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:52:51 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:52:53 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:52:56 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 18:52:58 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:22:41 | INFO | === Test: Admin dashboard ===
+2026-01-20 23:22:42 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_dashboard_20260120_232241.png
+2026-01-20 23:22:42 | ERROR | \u274c Test admin_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:22:42 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_dashboard_20260120_232242.png
+2026-01-20 23:22:45 | INFO | === Test: Accès gestion utilisateurs ===
+2026-01-20 23:22:46 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_user_management_access_20260120_232245.png
+2026-01-20 23:22:46 | ERROR | \u274c Test user_management_access échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:22:46 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_user_management_access_20260120_232246.png
+2026-01-20 23:22:48 | INFO | === Test: Déconnexion admin ===
+2026-01-20 23:22:49 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_logout_20260120_232248.png
+2026-01-20 23:22:49 | ERROR | \u274c Test admin_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:22:49 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_logout_20260120_232249.png
+2026-01-20 23:22:52 | INFO | === Test: Dashboard docteur ===
+2026-01-20 23:22:52 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_dashboard_20260120_232252.png
+2026-01-20 23:22:52 | ERROR | \u274c Test doctor_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:22:52 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_dashboard_loaded_20260120_232252.png
+2026-01-20 23:22:55 | INFO | === Test: Voir rendez-vous en attente ===
+2026-01-20 23:22:55 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_view_appointments_20260120_232255.png
+2026-01-20 23:22:55 | ERROR | \u274c Test view_appointments échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:22:56 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_view_pending_appointments_20260120_232255.png
+2026-01-20 23:22:58 | INFO | === Test: Accepter rendez-vous ===
+2026-01-20 23:22:59 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_accept_appointment_20260120_232258.png
+2026-01-20 23:22:59 | ERROR | \u274c Test accept_appointment échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:22:59 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_accept_appointment_20260120_232259.png
+2026-01-20 23:23:01 | INFO | === Test: Flux création ordonnance ===
+2026-01-20 23:23:02 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_create_prescription_flow_20260120_232301.png
+2026-01-20 23:23:02 | ERROR | \u274c Test create_prescription_flow échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:23:02 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_create_prescription_flow_20260120_232302.png
+2026-01-20 23:23:04 | INFO | === Test: Déconnexion docteur ===
+2026-01-20 23:23:05 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_logout_20260120_232304.png
+2026-01-20 23:23:05 | ERROR | \u274c Test doctor_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:23:05 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_logout_20260120_232305.png
+2026-01-20 23:23:07 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:08 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[wrong@user.com-Patient123!-invalide]_20260120_232308.png
+2026-01-20 23:23:12 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:12 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com-badpass123-incorrect]_20260120_232312.png
+2026-01-20 23:23:16 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:17 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com--obligatoire]_20260120_232316.png
+2026-01-20 23:23:20 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:20 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[-Patient123!-obligatoire]_20260120_232320.png
+2026-01-20 23:23:23 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:24 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[invalid-email-format-Patient123!-valide]_20260120_232324.png
+2026-01-20 23:23:27 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:27 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_success_20260120_232327.png
+2026-01-20 23:23:30 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:32 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_missing_date_20260120_232331.png
+2026-01-20 23:23:38 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:42 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:47 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:48 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:50 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:51 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:23:52 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:26:10 | INFO | === Test: Admin dashboard ===
+2026-01-20 23:26:11 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_dashboard_20260120_232610.png
+2026-01-20 23:26:11 | ERROR | \u274c Test admin_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:26:11 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_dashboard_20260120_232611.png
+2026-01-20 23:26:14 | INFO | === Test: Accès gestion utilisateurs ===
+2026-01-20 23:26:14 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_user_management_access_20260120_232614.png
+2026-01-20 23:26:14 | ERROR | \u274c Test user_management_access échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:26:14 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_user_management_access_20260120_232614.png
+2026-01-20 23:26:17 | INFO | === Test: Déconnexion admin ===
+2026-01-20 23:26:17 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_logout_20260120_232617.png
+2026-01-20 23:26:17 | ERROR | \u274c Test admin_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:26:17 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_logout_20260120_232617.png
+2026-01-20 23:26:20 | INFO | === Test: Dashboard docteur ===
+2026-01-20 23:26:20 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_dashboard_20260120_232620.png
+2026-01-20 23:26:20 | ERROR | \u274c Test doctor_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:26:20 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_dashboard_loaded_20260120_232620.png
+2026-01-20 23:26:23 | INFO | === Test: Voir rendez-vous en attente ===
+2026-01-20 23:26:23 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_view_appointments_20260120_232623.png
+2026-01-20 23:26:23 | ERROR | \u274c Test view_appointments échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:26:23 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_view_pending_appointments_20260120_232623.png
+2026-01-20 23:26:26 | INFO | === Test: Accepter rendez-vous ===
+2026-01-20 23:26:26 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_accept_appointment_20260120_232626.png
+2026-01-20 23:26:26 | ERROR | \u274c Test accept_appointment échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:26:26 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_accept_appointment_20260120_232626.png
+2026-01-20 23:26:29 | INFO | === Test: Flux création ordonnance ===
+2026-01-20 23:26:29 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_create_prescription_flow_20260120_232629.png
+2026-01-20 23:26:29 | ERROR | \u274c Test create_prescription_flow échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:26:29 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_create_prescription_flow_20260120_232629.png
+2026-01-20 23:26:32 | INFO | === Test: Déconnexion docteur ===
+2026-01-20 23:26:32 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_logout_20260120_232632.png
+2026-01-20 23:26:32 | ERROR | \u274c Test doctor_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:26:32 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_logout_20260120_232632.png
+2026-01-20 23:26:35 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:26:36 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[wrong@user.com-Patient123!-invalide]_20260120_232636.png
+2026-01-20 23:26:39 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:26:39 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com-badpass123-incorrect]_20260120_232639.png
+2026-01-20 23:26:42 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:26:43 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com--obligatoire]_20260120_232643.png
+2026-01-20 23:26:46 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:26:47 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[-Patient123!-obligatoire]_20260120_232646.png
+2026-01-20 23:26:49 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:26:50 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[invalid-email-format-Patient123!-valide]_20260120_232650.png
+2026-01-20 23:26:53 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:26:54 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_success_20260120_232653.png
+2026-01-20 23:26:56 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:26:57 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_missing_date_20260120_232657.png
+2026-01-20 23:27:00 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:03 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:07 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:08 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:10 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:11 | INFO | === Test: Admin dashboard ===
+2026-01-20 23:27:11 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_dashboard_20260120_232711.png
+2026-01-20 23:27:11 | ERROR | \u274c Test admin_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:27:11 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_dashboard_20260120_232711.png
+2026-01-20 23:27:12 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:13 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:14 | INFO | === Test: Accès gestion utilisateurs ===
+2026-01-20 23:27:15 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_user_management_access_20260120_232714.png
+2026-01-20 23:27:15 | ERROR | \u274c Test user_management_access échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:27:15 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_user_management_access_20260120_232715.png
+2026-01-20 23:27:18 | INFO | === Test: Déconnexion admin ===
+2026-01-20 23:27:18 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_logout_20260120_232718.png
+2026-01-20 23:27:18 | ERROR | \u274c Test admin_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:27:18 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_logout_20260120_232718.png
+2026-01-20 23:27:21 | INFO | === Test: Dashboard docteur ===
+2026-01-20 23:27:21 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_dashboard_20260120_232721.png
+2026-01-20 23:27:21 | ERROR | \u274c Test doctor_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:27:21 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_dashboard_loaded_20260120_232721.png
+2026-01-20 23:27:24 | INFO | === Test: Voir rendez-vous en attente ===
+2026-01-20 23:27:24 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_view_appointments_20260120_232724.png
+2026-01-20 23:27:24 | ERROR | \u274c Test view_appointments échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:27:24 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_view_pending_appointments_20260120_232724.png
+2026-01-20 23:27:27 | INFO | === Test: Accepter rendez-vous ===
+2026-01-20 23:27:27 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_accept_appointment_20260120_232727.png
+2026-01-20 23:27:27 | ERROR | \u274c Test accept_appointment échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:27:28 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_accept_appointment_20260120_232727.png
+2026-01-20 23:27:30 | INFO | === Test: Flux création ordonnance ===
+2026-01-20 23:27:31 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_create_prescription_flow_20260120_232730.png
+2026-01-20 23:27:31 | ERROR | \u274c Test create_prescription_flow échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:27:31 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_create_prescription_flow_20260120_232731.png
+2026-01-20 23:27:33 | INFO | === Test: Déconnexion docteur ===
+2026-01-20 23:27:34 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_logout_20260120_232733.png
+2026-01-20 23:27:34 | ERROR | \u274c Test doctor_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:27:34 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_logout_20260120_232734.png
+2026-01-20 23:27:36 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:38 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[wrong@user.com-Patient123!-invalide]_20260120_232738.png
+2026-01-20 23:27:41 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:41 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com-badpass123-incorrect]_20260120_232741.png
+2026-01-20 23:27:44 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:45 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com--obligatoire]_20260120_232745.png
+2026-01-20 23:27:48 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:49 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[-Patient123!-obligatoire]_20260120_232749.png
+2026-01-20 23:27:53 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:54 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[invalid-email-format-Patient123!-valide]_20260120_232753.png
+2026-01-20 23:27:57 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:27:58 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_success_20260120_232758.png
+2026-01-20 23:28:01 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:28:02 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_missing_date_20260120_232801.png
+2026-01-20 23:28:05 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:28:09 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:28:13 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:28:14 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:28:16 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:28:17 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:28:18 | INFO | Ouverture: https://localhost:7010/Account/Login
+2026-01-20 23:36:25 | INFO | === Test: Admin dashboard ===
+2026-01-20 23:36:26 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_dashboard_20260120_233625.png
+2026-01-20 23:36:26 | ERROR | \u274c Test admin_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:36:27 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_dashboard_20260120_233627.png
+2026-01-20 23:36:29 | INFO | === Test: Accès gestion utilisateurs ===
+2026-01-20 23:36:30 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_user_management_access_20260120_233629.png
+2026-01-20 23:36:30 | ERROR | \u274c Test user_management_access échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:36:30 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_user_management_access_20260120_233630.png
+2026-01-20 23:36:33 | INFO | === Test: Déconnexion admin ===
+2026-01-20 23:36:33 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_logout_20260120_233633.png
+2026-01-20 23:36:33 | ERROR | \u274c Test admin_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:36:33 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_logout_20260120_233633.png
+2026-01-20 23:36:36 | INFO | === Test: Dashboard docteur ===
+2026-01-20 23:36:36 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_dashboard_20260120_233636.png
+2026-01-20 23:36:36 | ERROR | \u274c Test doctor_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:36:36 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_dashboard_loaded_20260120_233636.png
+2026-01-20 23:36:39 | INFO | === Test: Voir rendez-vous en attente ===
+2026-01-20 23:36:39 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_view_appointments_20260120_233639.png
+2026-01-20 23:36:39 | ERROR | \u274c Test view_appointments échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:36:39 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_view_pending_appointments_20260120_233639.png
+2026-01-20 23:36:42 | INFO | === Test: Accepter rendez-vous ===
+2026-01-20 23:36:42 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_accept_appointment_20260120_233642.png
+2026-01-20 23:36:42 | ERROR | \u274c Test accept_appointment échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:36:42 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_accept_appointment_20260120_233642.png
+2026-01-20 23:36:45 | INFO | === Test: Flux création ordonnance ===
+2026-01-20 23:36:45 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_create_prescription_flow_20260120_233645.png
+2026-01-20 23:36:45 | ERROR | \u274c Test create_prescription_flow échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:36:46 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_create_prescription_flow_20260120_233645.png
+2026-01-20 23:36:48 | INFO | === Test: Déconnexion docteur ===
+2026-01-20 23:36:49 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_logout_20260120_233648.png
+2026-01-20 23:36:49 | ERROR | \u274c Test doctor_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:36:49 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_logout_20260120_233649.png
+2026-01-20 23:36:51 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:36:52 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[wrong@user.com-Patient123!-invalide]_20260120_233652.png
+2026-01-20 23:36:55 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:36:56 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com-badpass123-incorrect]_20260120_233656.png
+2026-01-20 23:36:59 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:36:59 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com--obligatoire]_20260120_233659.png
+2026-01-20 23:37:02 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:03 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[-Patient123!-obligatoire]_20260120_233703.png
+2026-01-20 23:37:06 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:07 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[invalid-email-format-Patient123!-valide]_20260120_233706.png
+2026-01-20 23:37:09 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:10 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_success_20260120_233710.png
+2026-01-20 23:37:13 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:14 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_missing_date_20260120_233713.png
+2026-01-20 23:37:17 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:20 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:24 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:25 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:27 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:28 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:37:29 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:39:47 | INFO | === Test: Admin dashboard ===
+2026-01-20 23:39:48 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_dashboard_20260120_233947.png
+2026-01-20 23:39:48 | ERROR | \u274c Test admin_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:39:48 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_dashboard_20260120_233948.png
+2026-01-20 23:39:51 | INFO | === Test: Accès gestion utilisateurs ===
+2026-01-20 23:39:51 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_user_management_access_20260120_233951.png
+2026-01-20 23:39:51 | ERROR | \u274c Test user_management_access échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:39:51 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_user_management_access_20260120_233951.png
+2026-01-20 23:39:54 | INFO | === Test: Déconnexion admin ===
+2026-01-20 23:39:54 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_admin_logout_20260120_233954.png
+2026-01-20 23:39:54 | ERROR | \u274c Test admin_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:39:54 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_admin_logout_20260120_233954.png
+2026-01-20 23:39:57 | INFO | === Test: Dashboard docteur ===
+2026-01-20 23:39:57 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_dashboard_20260120_233957.png
+2026-01-20 23:39:57 | ERROR | \u274c Test doctor_dashboard échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:39:57 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_dashboard_loaded_20260120_233957.png
+2026-01-20 23:40:00 | INFO | === Test: Voir rendez-vous en attente ===
+2026-01-20 23:40:00 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_view_appointments_20260120_234000.png
+2026-01-20 23:40:00 | ERROR | \u274c Test view_appointments échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:40:00 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_view_pending_appointments_20260120_234000.png
+2026-01-20 23:40:04 | INFO | === Test: Accepter rendez-vous ===
+2026-01-20 23:40:04 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_accept_appointment_20260120_234004.png
+2026-01-20 23:40:04 | ERROR | \u274c Test accept_appointment échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:40:04 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_accept_appointment_20260120_234004.png
+2026-01-20 23:40:07 | INFO | === Test: Flux création ordonnance ===
+2026-01-20 23:40:07 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_create_prescription_flow_20260120_234007.png
+2026-01-20 23:40:07 | ERROR | \u274c Test create_prescription_flow échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:40:07 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_create_prescription_flow_20260120_234007.png
+2026-01-20 23:40:10 | INFO | === Test: Déconnexion docteur ===
+2026-01-20 23:40:10 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_doctor_logout_20260120_234010.png
+2026-01-20 23:40:10 | ERROR | \u274c Test doctor_logout échoué: 'TestConfig' object has no attribute 'BASE_URL'
+2026-01-20 23:40:10 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_doctor_logout_20260120_234010.png
+2026-01-20 23:40:13 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:14 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[wrong@user.com-Patient123!-invalide]_20260120_234014.png
+2026-01-20 23:40:17 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:17 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com-badpass123-incorrect]_20260120_234017.png
+2026-01-20 23:40:20 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:21 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[patient@test.com--obligatoire]_20260120_234021.png
+2026-01-20 23:40:24 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:25 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[-Patient123!-obligatoire]_20260120_234024.png
+2026-01-20 23:40:28 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:28 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_login_invalid_cases[invalid-email-format-Patient123!-valide]_20260120_234028.png
+2026-01-20 23:40:31 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:32 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_success_20260120_234032.png
+2026-01-20 23:40:35 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:36 | ERROR | Screenshot échec: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\screenshots\FAIL_test_patient_book_appointment_missing_date_20260120_234035.png
+2026-01-20 23:40:39 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:42 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:46 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:47 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:48 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:49 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:40:50 | INFO | Ouverture page login: https://localhost:7010/Account/Login
+2026-01-20 23:48:07 | INFO | Lancement validation 21 endpoints
+2026-01-20 23:48:07 | INFO | TEST: POST /api/auth/register
+2026-01-20 23:48:07 | INFO | POST /api/auth/register | Status: 400 | Time: 0.10s
+2026-01-20 23:48:07 | INFO | TEST: POST /api/auth/login
+2026-01-20 23:48:07 | INFO | POST /api/auth/login | Status: 401 | Time: 0.05s
+2026-01-20 23:48:07 | INFO | TEST: GET /api/appointments
+2026-01-20 23:48:07 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | GET /api/appointments | Status: 401 | Time: 0.06s
+2026-01-20 23:48:08 | INFO | TEST: POST /api/appointments
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | POST /api/appointments | Status: 401 | Time: 0.03s
+2026-01-20 23:48:08 | INFO | TEST: PUT /api/appointments/1
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | PUT /api/appointments/1 | Status: 401 | Time: 0.04s
+2026-01-20 23:48:08 | INFO | TEST: DELETE /api/appointments/1
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | DELETE /api/appointments/1 | Status: 401 | Time: 0.02s
+2026-01-20 23:48:08 | INFO | TEST: GET /api/prescriptions
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | GET /api/prescriptions | Status: 401 | Time: 0.03s
+2026-01-20 23:48:08 | INFO | TEST: POST /api/prescriptions
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | POST /api/prescriptions | Status: 401 | Time: 0.03s
+2026-01-20 23:48:08 | INFO | TEST: PUT /api/prescriptions/1
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | PUT /api/prescriptions/1 | Status: 401 | Time: 0.04s
+2026-01-20 23:48:08 | INFO | TEST: PUT /api/prescriptions/accept/1
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | PUT /api/prescriptions/accept/1 | Status: 401 | Time: 0.03s
+2026-01-20 23:48:08 | INFO | TEST: DELETE /api/prescriptions/1
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | DELETE /api/prescriptions/1 | Status: 401 | Time: 0.04s
+2026-01-20 23:48:08 | INFO | TEST: GET /api/medications
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | GET /api/medications | Status: 401 | Time: 0.02s
+2026-01-20 23:48:08 | INFO | TEST: POST /api/medications
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | POST /api/medications | Status: 401 | Time: 0.02s
+2026-01-20 23:48:08 | INFO | TEST: PUT /api/medications/1
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | PUT /api/medications/1 | Status: 401 | Time: 0.03s
+2026-01-20 23:48:08 | INFO | TEST: DELETE /api/medications/1
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | DELETE /api/medications/1 | Status: 401 | Time: 0.04s
+2026-01-20 23:48:08 | INFO | TEST: GET /api/notifications
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:08 | INFO | GET /api/notifications | Status: 401 | Time: 0.04s
+2026-01-20 23:48:08 | INFO | TEST: PUT /api/notifications/1/read
+2026-01-20 23:48:08 | INFO | Auth token status: 401
+2026-01-20 23:48:09 | INFO | PUT /api/notifications/1/read | Status: 401 | Time: 0.02s
+2026-01-20 23:48:09 | INFO | TEST: GET /api/admin/users
+2026-01-20 23:48:09 | INFO | Auth token status: 401
+2026-01-20 23:48:09 | INFO | GET /api/admin/users | Status: 401 | Time: 0.03s
+2026-01-20 23:48:09 | INFO | TEST: POST /api/admin/users
+2026-01-20 23:48:09 | INFO | Auth token status: 401
+2026-01-20 23:48:09 | INFO | POST /api/admin/users | Status: 401 | Time: 0.04s
+2026-01-20 23:48:09 | INFO | TEST: PUT /api/admin/users/1
+2026-01-20 23:48:09 | INFO | Auth token status: 401
+2026-01-20 23:48:09 | INFO | PUT /api/admin/users/1 | Status: 405 | Time: 0.05s
+2026-01-20 23:48:09 | INFO | TEST: DELETE /api/admin/users/1
+2026-01-20 23:48:09 | INFO | Auth token status: 401
+2026-01-20 23:48:09 | INFO | DELETE /api/admin/users/1 | Status: 401 | Time: 0.04s
+2026-01-20 23:48:09 | INFO | Résultats sauvegardés: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\reports\swagger_results.json
+2026-01-20 23:48:10 | INFO | DÉBUT tests de sécurité
+2026-01-20 23:48:10 | INFO | DÉBUT tests SQL injection
+2026-01-20 23:48:10 | INFO | Test 1 | Payload: {'email': "admin@sahtycare.com' OR '1'='1", 'password': 'anything'} | Status: 401
+2026-01-20 23:48:10 | INFO | Test 2 | Payload: {'email': 'admin@sahtycare.com', 'password': "' OR '1'='1"} | Status: 401
+2026-01-20 23:48:10 | INFO | Test 3 | Payload: {'email': "admin@sahtycare.com'; --", 'password': 'test'} | Status: 401
+2026-01-20 23:48:10 | INFO | Rapport généré: C:\Users\ASUS\Desktop\Projet_Test_SahtyCare\reports\security_results.txt
